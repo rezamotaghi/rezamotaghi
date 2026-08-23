@@ -2,7 +2,7 @@
 
 Oral and maxillofacial radiologist, board-certified, 100,000+ studies reported. I read medical images every day.
 
-I build the training data from my own reads, train the models on a rented GPU, and run the evaluation that says whether they can be trusted. The first model learned exactly how I write a report and nothing about the image; the evaluation caught it. Chief Innovation Officer, running enterprise AI in production.
+I build the training data from my own reads, train the models, and run the evaluation that says whether they can be trusted. The first model learned exactly how I write a report and nothing about the image; the evaluation caught it. Chief Innovation Officer, running enterprise AI in production.
 
 I build agent-native instruments: bounded verbs for the agent, decisions for the human.
 
